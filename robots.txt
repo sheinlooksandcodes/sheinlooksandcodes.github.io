@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sheinlooksandcodes.github.io/sitemap.xml
